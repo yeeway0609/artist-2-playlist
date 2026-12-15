@@ -2,6 +2,7 @@
   "name": "artist-2-playlist",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@12.16.1",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -10,7 +11,7 @@
   },
   "dependencies": {
     "@lottiefiles/dotlottie-react": "^0.12.1",
-    "@next/third-parties": "^15.3.1",
+    "@next/third-parties": "^16.5.1",
     "@radix-ui/react-avatar": "^1.1.2",
     "@radix-ui/react-checkbox": "^1.1.3",
     "@radix-ui/react-dialog": "^1.1.4",
@@ -25,13 +26,13 @@
     "@spotify/web-api-ts-sdk": "^1.2.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "cmdk": "1.0.0",
+    "cmdk": "1.1.1",
     "lucide-react": "^0.469.0",
-    "next": "16.2.6",
-    "next-auth": "^4.24.12",
+    "next": "16.5.1",
+    "next-auth": "^4.24.15",
     "next-themes": "^0.4.4",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
     "use-debounce": "^10.0.4",
@@ -39,22 +40,16 @@
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "eslint": "^9.33.0",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.5.1",
     "eslint-import-resolver-typescript": "^3.7.0",
     "eslint-plugin-import": "^2.32.0",
-    "postcss": "^8.5.15",
+    "postcss": "^8.5.35",
     "prettier": "^3.4.2",
     "prettier-plugin-tailwindcss": "^0.6.9",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
-  },
-  "pnpm": {
-    "overrides": {
-      "@babel/runtime": "^7.26.10",
-      "brace-expansion": "~2.0.2"
-    }
   }
 }
