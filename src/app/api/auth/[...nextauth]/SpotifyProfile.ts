@@ -41,7 +41,7 @@ export async function refreshAccessToken(token: JWT) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/x-www-form-urlencoded',
-        Authorization: `Basic ${basic}`,
+        'Authorization': `Basic ${basic}`,
       },
       body: new URLSearchParams({
         grant_type: 'refresh_token',
