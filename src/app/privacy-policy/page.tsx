@@ -1,6 +1,6 @@
 export default function Page() {
   return (
-    <div className="text-wrap px-2 pb-20">
+    <div className="text-wrap px-5 pb-20">
       <h1 className="page-title">Privacy Policy</h1>
 
       <p className="text-center">Last updated: 2025.04.21</p>

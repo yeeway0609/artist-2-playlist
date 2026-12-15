@@ -42,7 +42,7 @@ export default async function RootLayout({
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
             <div className="flex w-full max-w-screen-sm flex-col">
               <Header />
-              <main className="flex flex-grow flex-col items-center px-5">{children}</main>
+              <main className="flex flex-grow flex-col items-center">{children}</main>
             </div>
             <Footer />
           </ThemeProvider>

@@ -1,0 +1,8 @@
+overrides:
+  '@babel/runtime': ^7.26.10
+  brace-expansion: ^2.1.2
+
+# sharp 與 unrs-resolver 都有預編譯 binary，不需要跑 build script
+allowBuilds:
+  sharp: false
+  unrs-resolver: false

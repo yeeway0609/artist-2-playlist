@@ -1,5 +1,4 @@
 // REFERENCE: https://developer.spotify.com/documentation/web-api
-
 import { PlaylistedTrack, SimplifiedAlbum, SimplifiedPlaylist, SimplifiedTrack, Track } from '@spotify/web-api-ts-sdk'
 import sdk from '@/lib/spotifySdk'
 
@@ -127,9 +126,11 @@ export async function addTracksToPlaylist(playlistId: string, tracks: Simplified
   }
 }
 
+const DEFAULT_PLAYLIST_DESCRIPTION = 'Created with Artist2Playlist'
+
 export async function createPlaylist(userId: string, name: string) {
   try {
-    const response = await sdk.playlists.createPlaylist(userId, { name })
+    const response = await sdk.playlists.createPlaylist(userId, { name, description: DEFAULT_PLAYLIST_DESCRIPTION })
     return response
   } catch (error) {
     throw error

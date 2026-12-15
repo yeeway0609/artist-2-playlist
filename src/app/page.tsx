@@ -16,7 +16,7 @@ export default function Page() {
 
   if (!session || session.status !== 'authenticated') {
     return (
-      <div className="flex h-full flex-col items-center justify-center py-20 text-center">
+      <div className="flex h-full flex-col items-center justify-center px-5 py-20 text-center">
         <h1 className="max-w-[360px] text-pretty text-4xl font-semibold">
           Add every song by any artist to a playlist in{' '}
           <span className="bg-gradient-title bg-clip-text text-transparent">One Click</span>
@@ -58,5 +58,9 @@ export default function Page() {
     )
   }
 
-  return <Dashboard />
+  return (
+    <div className="flex w-full justify-center px-5">
+      <Dashboard />
+    </div>
+  )
 }

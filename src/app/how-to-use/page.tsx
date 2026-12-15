@@ -1,6 +1,6 @@
 export default function Page() {
   return (
-    <div className="pb-20">
+    <div className="px-5 pb-20">
       <h1 className="page-title">How to use</h1>
 
       <video className="mx-auto aspect-[9/16] h-[480px] w-[270px] rounded-lg border border-gray-500" controls muted>
